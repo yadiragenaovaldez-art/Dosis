@@ -1,0 +1,6 @@
+{
+  "name": "Dosis",
+  "description": "Recordatorio inteligente de medicamentos con foto de cada receta, alarmas personalizadas y control de inventario disponible.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
